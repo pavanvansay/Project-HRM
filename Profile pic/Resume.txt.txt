@@ -1,0 +1,33 @@
+Arjun Sharma
+
+Email: arjun.sharma@example.com
+Phone: +91 9876543210
+Location: Hyderabad, India
+
+Professional Summary
+Motivated Software Engineer with experience in web automation and testing.
+
+Skills
+- Java
+- Selenium
+- Playwright
+- JavaScript
+- SQL
+
+Experience
+QA Engineer
+ABC Technologies
+2022 - Present
+
+- Developed automated test scripts using Playwright.
+- Performed functional and regression testing.
+- Reported and tracked defects.
+
+Education
+Bachelor of Technology in Computer Science
+XYZ University
+2022
+
+Certifications
+- Playwright Automation Testing
+- ISTQB Foundation Level

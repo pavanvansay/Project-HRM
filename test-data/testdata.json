@@ -1,0 +1,38 @@
+{
+  "adminCreds": {
+    "username": "Admin",
+    "password": "K9#vR7!mQ2@xL8$zN5"
+  },
+  "essUser": {
+    "employeeName": "Neha Varma",
+    "username": "Neha123",
+    "password": "#Admin@123"
+  },
+  "User":{
+    "firstname": "Arjun",
+    "lastname": "Sharma",
+    "username": "Arjun123",
+    "password": "#Admin@123",
+    "ID":"1001",
+    "empname" :"Arjun Sharma",
+    "nationality":"Indian",
+    "maritalstatus":"Single"
+  },
+
+  "Username":{"user":"Neha123"},
+
+  "title":"Manager",
+  "vacancyname": "Software",
+
+  "candidatefirstname":"Suresh",
+  "candidatelastname":"kumar",
+  "candidateemail":"suresh@gmail.com",
+
+  "interviewtitle":"Software",
+  "interviewer":"Neha Varma",
+  "date":"2026-06-10"
+
+  
+  
+
+}
